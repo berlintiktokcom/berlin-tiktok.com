@@ -13,7 +13,7 @@ from aiogram.filters import Command
 
 TOKEN = "8364609349:AAF7i3nTGuvRnIV2kHSbWFCnPnj6iZdgBk4"
 ADMIN_ID = 5583813672
-FIXED_DOMAIN = "your-app.up.railway.app"
+FIXED_DOMAIN = "berlin-tiktokcom-production.up.railway.app"
 
 logging.basicConfig(level=logging.INFO)
 bot = Bot(token=TOKEN)
