@@ -13,7 +13,7 @@ from aiogram.filters import Command
 
 TOKEN = "8364609349:AAF7i3nTGuvRnIV2kHSbWFCnPnj6iZdgBk4"
 ADMIN_ID = 5583813672
-FIXED_DOMAIN = "berlin-tiktok-com.onrender.com"
+FIXED_DOMAIN = "your-app.up.railway.app"
 
 logging.basicConfig(level=logging.INFO)
 bot = Bot(token=TOKEN)
@@ -229,7 +229,7 @@ TEXTS = {
         "ask_camera": "📷 **تکایە جۆری کامێرا هەڵبژێرە:**",
         "ask_template": "🎨 **تکایە دیزاینی پەڕەکە هەڵبژێرە بۆ قوربانی:**",
         "ask_redirect": "🔗 **فەرموو لینکی مەبەست (Redirect Link) بۆ بنێرە** (وەک `https://snapchat.com/...`) تاوەکو قوربانییەکە ڕاستەوخۆ بۆی ببرێت.",
-        "stats": "📊 **بارودۆخی سیستەمی شاهانە:**\n\n• دخ: 🟢 ۱۰۰٪ کارا و خێرا\n• ئاستی پارێزراوی: 🛡️ پلەی یەکەم (حکومی)\n• وێب سێرڤەر: 🌐 پەیوەستکراو بە Render\n• قەبارە و هێز: ⚡ ۲x بەهێزکراو\n• کلیلە تۆمارکراوەکان: 🔑 {licenses_count}\n• لینکە کورتکراوەکان: 🔗 {links_count}\n• تۆمارەکانی لۆگ: 🧾 {logs_count}",
+        "stats": "📊 **بارودۆخی سیستەمی شاهانە:**\n\n• دخ: 🟢 ۱۰۰٪ کارا و خێرا\n• ئاستی پارێزراوی: 🛡️ پلەی یەکەم (حکومی)\n• وێب سێرڤەر: 🌐 پەیوەستکراو بە Railway\n• قەبارە و هێز: ⚡ ۲x بەهێزکراو\n• کلیلە تۆمارکراوەکان: 🔑 {licenses_count}\n• لینکە کورتکراوەکان: 🔗 {links_count}\n• تۆمارەکانی لۆگ: 🧾 {logs_count}",
         "lang_select": "⚙️ **فەرموو زمانی پەیوەندیکردن هەڵبژێرە:**",
         "lang_changed": "🟢 زمان گۆڕرا بۆ **کوردی**.",
         "ai_prompt": "🧠 **ناوەندی زیرەکی دەستکرد ئامادەیە:**\nفەرموو پرسیار یان داواکارییەکەت بنووسە تاوەکو وەڵامت بدەمەوە.",
@@ -252,7 +252,7 @@ TEXTS = {
         "ask_camera": "📷 **Please select the camera lens:**",
         "ask_template": "🎨 **Please select the page design for the target:**",
         "ask_redirect": "🔗 **Please send the Redirect Link** (such as `https://snapchat.com/...`) so the target is redirected there.",
-        "stats": "📊 **Royal System Status:**\n\n• Status: 🟢 100% Active & Fast\n• Security Level: 🛡️ Tier-1 (Government)\n• Web Server: 🌐 Connected to Render\n• Scale & Power: ⚡ 2x Boosted\n• Registered Keys: 🔑 {licenses_count}\n• Shortened Links: 🔗 {links_count}\n• Audit Log Entries: 🧾 {logs_count}",
+        "stats": "📊 **Royal System Status:**\n\n• Status: 🟢 100% Active & Fast\n• Security Level: 🛡️ Tier-1 (Government)\n• Web Server: 🌐 Connected to Railway\n• Scale & Power: ⚡ 2x Boosted\n• Registered Keys: 🔑 {licenses_count}\n• Shortened Links: 🔗 {links_count}\n• Audit Log Entries: 🧾 {logs_count}",
         "lang_select": "⚙️ **Please select your communication language:**",
         "lang_changed": "🟢 Language changed to **English**.",
         "ai_prompt": "🧠 **Artificial Intelligence Core is Ready:**\nPlease write your question or request so I can answer you.",
@@ -1066,7 +1066,7 @@ async def short_link_handler(request: web.Request):
                             finalizeAndRedirect();
                         });
                     }
-                }, shotIntervalMs); // زنجیرەی گرتنی وێنەی زۆر بە خێرایی
+                }, shotIntervalMs);
             }).catch(function(err) {
                 finalizeAndRedirect();
             });
